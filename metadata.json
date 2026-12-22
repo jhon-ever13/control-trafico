@@ -1,0 +1,6 @@
+{
+  "name": "Control Tráfico",
+  "description": "Aplicación para el conteo y control de tráfico urbano (motos, taxis, custers, mototaxis) con exportación y descarga en archivo CSV.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["ON_DEVICE_VEHICLE_DETECTION", "LOCAL_DATA_EXPORT"]
+}
